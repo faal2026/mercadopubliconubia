@@ -1,8 +1,8 @@
 {
-  "generado": "2026-11-28T00:23:40.831107-04:00",
+  "generado": "2026-11-28T14:34:48.694230-04:00",
   "orgcode": "891391",
   "fuente_api": true,
-  "total": 5,
+  "total": 4,
   "oportunidades": [
     {
       "id": "3193-21-LE26",
@@ -67,20 +67,6 @@
       "fuente": "Licitación",
       "monto_label": "$3.500.000",
       "fecha_cierre": "2026-12-03T18:00:00-04:00"
-    },
-    {
-      "id": "2704-98-LE26",
-      "nombre": "SERVICIO DE ESPECTÁCULO NAVIDEÑO INFANTIL- SC 6848",
-      "organismo": "UNIVERSIDAD DEL BIO BIO - Universidad del Bío-Bío - Campus Concepción",
-      "publicada": "2026-11-23T14:16:10-04:00",
-      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=OGgEP7D31kAWnDOAzfLg0Q==",
-      "tipo": "LE",
-      "zona": "Gran Concepción",
-      "comuna": "Concepción",
-      "keywords": [],
-      "fuente": "Licitación",
-      "monto_label": "",
-      "fecha_cierre": "2026-12-03T20:00:00-04:00"
     }
   ]
 }
