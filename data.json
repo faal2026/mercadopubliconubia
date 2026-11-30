@@ -1,8 +1,8 @@
 {
-  "generado": "2026-11-29T14:56:25.969105-04:00",
+  "generado": "2026-11-29T23:50:40.915828-04:00",
   "orgcode": "891391",
   "fuente_api": true,
-  "total": 3,
+  "total": 2,
   "oportunidades": [
     {
       "id": "3193-21-LE26",
@@ -35,22 +35,6 @@
       "fuente": "Licitación",
       "monto_label": "$400.000",
       "fecha_cierre": "2026-12-09T15:22:00-04:00"
-    },
-    {
-      "id": "4414-84-LE26",
-      "nombre": "SERVICIO PRODUCCION ALIMENTACION Y LOCAL PARA ACT",
-      "organismo": "I MUNICIPALIDAD DE ARAUCO - Finanzas Municipalidad de Arauco",
-      "publicada": "2026-11-24T21:04:25-04:00",
-      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=Tq2MqVTjoMiqdY8uo1aSIQ==",
-      "tipo": "LE",
-      "zona": "Biobío",
-      "comuna": "Arauco",
-      "keywords": [
-        "alimentación"
-      ],
-      "fuente": "Licitación",
-      "monto_label": "",
-      "fecha_cierre": "2026-12-03T09:00:00-04:00"
     }
   ]
 }
