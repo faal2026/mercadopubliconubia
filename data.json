@@ -1,9 +1,27 @@
 {
-  "generado": "2026-12-03T08:59:24.505430-04:00",
+  "generado": "2026-12-04T07:20:51.507954-04:00",
   "orgcode": "891391",
   "fuente_api": true,
-  "total": 1,
+  "total": 2,
   "oportunidades": [
+    {
+      "id": "1733-11-LE26",
+      "nombre": "SERVICIO DE CASINO SEDE BIOBIO INFOR",
+      "organismo": "INSTITUTO FORESTAL - Instituto Forestal",
+      "publicada": "2026-12-03T19:35:46-04:00",
+      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=OdrH1mMuOSRxX1NaE545bg==",
+      "tipo": "LE",
+      "zona": "Gran Concepción",
+      "comuna": "San Pedro de la Paz",
+      "keywords": [
+        "alimentación",
+        "almuerzo",
+        "casino"
+      ],
+      "fuente": "Licitación",
+      "monto_label": "$23.562.000",
+      "fecha_cierre": "2026-12-16T15:00:00-04:00"
+    },
     {
       "id": "3193-23-LE26",
       "nombre": "SERVICIO ASEO GOBERNACIÓN MARITIMA T.",
