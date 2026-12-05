@@ -1,9 +1,23 @@
 {
-  "generado": "2026-12-04T07:20:51.507954-04:00",
+  "generado": "2026-12-04T23:57:32.254154-04:00",
   "orgcode": "891391",
   "fuente_api": true,
-  "total": 2,
+  "total": 3,
   "oportunidades": [
+    {
+      "id": "4189-61-LE26",
+      "nombre": "Contrato de Suministro de Canastas de Alimentos",
+      "organismo": "I MUNICIPALIDAD DE LEBU - Administración y Finanzas",
+      "publicada": "2026-12-04T18:20:23-04:00",
+      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=doxBrQs/wQwCZc1jc6a+/A==",
+      "tipo": "LE",
+      "zona": "Biobío",
+      "comuna": "Biobío",
+      "keywords": [],
+      "fuente": "Licitación",
+      "monto_label": "$22.000.000",
+      "fecha_cierre": "2026-12-09T16:10:00-04:00"
+    },
     {
       "id": "1733-11-LE26",
       "nombre": "SERVICIO DE CASINO SEDE BIOBIO INFOR",
