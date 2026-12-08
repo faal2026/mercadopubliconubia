@@ -1,9 +1,39 @@
 {
-  "generado": "2026-12-06T23:52:53.322127-04:00",
+  "generado": "2026-12-07T20:09:46.837478-04:00",
   "orgcode": "891391",
   "fuente_api": true,
-  "total": 3,
+  "total": 4,
   "oportunidades": [
+    {
+      "id": "717503-9-LE26",
+      "nombre": "ACTIVIDADES EN EL CENTRO DEL PAIS PARA LA ACHM",
+      "organismo": "Asociación Chilena de Municipalidades - Asociación Chilena de Municipalidades",
+      "publicada": "2026-12-07T19:30:36-04:00",
+      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=bHxg9WkwnKgwouPF4PL05g==",
+      "tipo": "LE",
+      "zona": "Gran Concepción",
+      "comuna": "Concepción",
+      "keywords": [
+        "coffee break"
+      ],
+      "fuente": "Licitación",
+      "monto_label": "",
+      "fecha_cierre": "2026-12-17T15:00:00-04:00"
+    },
+    {
+      "id": "1057544-413-LE26",
+      "nombre": "Contratación de Servicios Médicos y No Médicos para Consultas de Pacientes Gineco-Oncológicos en Hospital Las Higueras",
+      "organismo": "SERVICIO DE SALUD DE TALCAHUANO HOSPITAL - Bienes y Servicios",
+      "publicada": "2026-12-07T14:22:02-04:00",
+      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=Xv8CZmohemuZFHLtLs6OAg==",
+      "tipo": "LE",
+      "zona": "Gran Concepción",
+      "comuna": "Talcahuano",
+      "keywords": [],
+      "fuente": "Licitación",
+      "monto_label": "",
+      "fecha_cierre": "2026-12-17T15:00:00-04:00"
+    },
     {
       "id": "4189-61-LE26",
       "nombre": "Contrato de Suministro de Canastas de Alimentos",
@@ -35,20 +65,6 @@
       "fuente": "Licitación",
       "monto_label": "$23.562.000",
       "fecha_cierre": "2026-12-16T15:00:00-04:00"
-    },
-    {
-      "id": "3193-23-LE26",
-      "nombre": "SERVICIO ASEO GOBERNACIÓN MARITIMA T.",
-      "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA - GOBERNACION MARITIMA DE TALCAHUANO",
-      "publicada": "2026-12-02T15:20:49-04:00",
-      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=IwdOW9rg+ZS8pNkRpHFWyA==",
-      "tipo": "LE",
-      "zona": "Gran Concepción",
-      "comuna": "Talcahuano",
-      "keywords": [],
-      "fuente": "Licitación",
-      "monto_label": "$8.500.000",
-      "fecha_cierre": "2026-12-21T15:30:00-04:00"
     }
   ]
 }
