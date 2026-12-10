@@ -1,9 +1,23 @@
 {
-  "generado": "2026-12-09T03:18:30.738929-04:00",
+  "generado": "2026-12-09T21:11:07.717542-04:00",
   "orgcode": "891391",
   "fuente_api": true,
   "total": 3,
   "oportunidades": [
+    {
+      "id": "3193-24-LE26",
+      "nombre": "SERVICIO DE ARRIENDO GRUPO ELECTRÓGENO PARA EL OPV PILOTO PARDO AÑO 2027",
+      "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA - GOBERNACION MARITIMA DE TALCAHUANO",
+      "publicada": "2026-12-09T12:50:58-04:00",
+      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=WuRCGRt4DPMLcsjZ9kwXsw==",
+      "tipo": "LE",
+      "zona": "Gran Concepción",
+      "comuna": "Talcahuano",
+      "keywords": [],
+      "fuente": "Licitación",
+      "monto_label": "$58.554.607",
+      "fecha_cierre": "2026-12-22T12:00:00-04:00"
+    },
     {
       "id": "717503-9-LE26",
       "nombre": "ACTIVIDADES EN EL CENTRO DEL PAIS PARA LA ACHM",
@@ -33,20 +47,6 @@
       "fuente": "Licitación",
       "monto_label": "",
       "fecha_cierre": "2026-12-17T15:00:00-04:00"
-    },
-    {
-      "id": "4189-61-LE26",
-      "nombre": "Contrato de Suministro de Canastas de Alimentos",
-      "organismo": "I MUNICIPALIDAD DE LEBU - Administración y Finanzas",
-      "publicada": "2026-12-04T18:20:23-04:00",
-      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=doxBrQs/wQwCZc1jc6a+/A==",
-      "tipo": "LE",
-      "zona": "Biobío",
-      "comuna": "Biobío",
-      "keywords": [],
-      "fuente": "Licitación",
-      "monto_label": "$22.000.000",
-      "fecha_cierre": "2026-12-09T16:10:00-04:00"
     }
   ]
 }
