@@ -1,7 +1,22 @@
 {
-  "generado": "2026-12-15T04:06:09.892913-04:00",
+  "generado": "2026-12-16T00:53:30.937572-04:00",
   "orgcode": "891391",
   "fuente_api": true,
-  "total": 0,
-  "oportunidades": []
+  "total": 1,
+  "oportunidades": [
+    {
+      "id": "1057421-55-LE26",
+      "nombre": "CONVENIO DE SUMINISTRO DE SUPLEMENTOS NUTRICIONALES PARA EL HOSPITAL DE LAJA",
+      "organismo": "SERVICIO DE SALUD BIO BIO HOSPITAL DE LAJA - Bienes y Servicios",
+      "publicada": "2026-12-15T18:28:45-04:00",
+      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=LajHkiHRfEkZ7baK5nqFyA==",
+      "tipo": "LE",
+      "zona": "Biobío",
+      "comuna": "Biobío",
+      "keywords": [],
+      "fuente": "Licitación",
+      "monto_label": "$35.000.000",
+      "fecha_cierre": "2026-12-28T15:01:00-04:00"
+    }
+  ]
 }
