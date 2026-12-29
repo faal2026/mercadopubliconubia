@@ -1,22 +1,7 @@
 {
-  "generado": "2026-12-28T17:14:59.676889-04:00",
+  "generado": "2026-12-29T00:29:34.897010-04:00",
   "orgcode": "891391",
   "fuente_api": true,
-  "total": 1,
-  "oportunidades": [
-    {
-      "id": "4486-50-LE26",
-      "nombre": "ARRIENDO DE CARPAS PARA EL FESTIVAL AGUAS DEL BIO",
-      "organismo": "I MUNICIPALIDAD DE NEGRETE - Ilustre Municipalidad de Negrete",
-      "publicada": "2026-12-23T21:14:44-04:00",
-      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=1bZTTLNUpGVaLvSt82oIyw==",
-      "tipo": "LE",
-      "zona": "Biobío",
-      "comuna": "Biobío",
-      "keywords": [],
-      "fuente": "Licitación",
-      "monto_label": "",
-      "fecha_cierre": "2027-01-04T16:00:00-04:00"
-    }
-  ]
+  "total": 0,
+  "oportunidades": []
 }
