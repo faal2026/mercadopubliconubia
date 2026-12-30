@@ -1,9 +1,24 @@
 {
-  "generado": "2026-12-29T23:08:10.848776-04:00",
+  "generado": "2026-12-30T19:05:18.560077-04:00",
   "orgcode": "891391",
   "fuente_api": true,
-  "total": 1,
+  "total": 2,
   "oportunidades": [
+    {
+      "id": "2704-109-LE26",
+      "nombre": "8239 SERVICIO DE CAFETERÍA EN FEDERACIÓN DE ESTUDI",
+      "organismo": "UNIVERSIDAD DEL BIO BIO - Universidad del Bío-Bío - Campus Concepción",
+      "publicada": "2026-12-30T17:34:23-04:00",
+      "link": "http://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=N/r6IkS96mgKdS7QXKSVpA==",
+      "tipo": "LE",
+      "zona": "Gran Concepción",
+      "comuna": "Concepción",
+      "keywords": [
+        "cafetería"
+      ],
+      "fuente": "Licitación",
+      "monto_label": ""
+    },
     {
       "id": "4032-32-LP26",
       "nombre": "SERVICIO DE ARRIENDO E INSTALACIÓN DE CARPAS FAGAF 2027",
